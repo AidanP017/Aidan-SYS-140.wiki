@@ -4,10 +4,10 @@ In mathematics, there are a multitude of different digits and digit combinations
 
 There are four common types of number systems that individuals might come across in using computers, each of which have unique symbols to represent its numbers.
 
-Base 10 (Decimal)
-Base 2 (Binary)
-Base 8 (Octal)
-Base 16 (Hexadecimal)
+* Base 10 (Decimal)
+* Base 2 (Binary)
+* Base 8 (Octal)
+* Base 16 (Hexadecimal)
 
 When every symbol is used up in a number system, these three rules are followed:
 
