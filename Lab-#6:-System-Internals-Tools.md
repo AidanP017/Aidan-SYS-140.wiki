@@ -6,4 +6,4 @@ We learned to change the settings in the file explorer to show full filenames an
 
 We learned to run the _chkdsk c:_ command in the command prompt in order to check the status of the system's c-drive. And we also learned to navigate the event viewer and determine if there are any events with errors in the system.
 
-Lastly, we learned to navigate to the System Tools settings and edit the local users and groups. We added a user and gave it a nominal password that would be set up to be changed once the user logs in to the computer.
+Lastly, we learned to navigate to the "System Tools" settings and edit the local users and groups. We added a user and gave it a nominal password that would be set up to be changed once the user logs in to the computer.
