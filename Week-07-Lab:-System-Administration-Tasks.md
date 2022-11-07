@@ -6,4 +6,4 @@ We learned to show a file's full name and its extensions through the view menu i
 
 We learned to run the _chkdsk c:_ command in the command prompt to check the computer's c-drive. And we learned to examine the event viewer to identify any events with errors in them and arrange them appropriately.
 
-Lastly, we learned to edit the users in the "Computer Management" option of the Windows settings. We learned to add a new user and how to force them to change their password the next time they login to the system.
+Lastly, we learned to edit the users in the "Computer Management" option of the Windows settings. We learned to add a new user and how to force the user to change their password the next time they login to the system.
