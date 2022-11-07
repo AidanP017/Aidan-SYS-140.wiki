@@ -1,1 +1,3 @@
-gfh
+In this lab, we practiced with the _nslookup_, _ping_, and _tracert_ commands in the command prompt to evaluate their use and apply them to the **champlain.edu** server.
+
+Practicing the _nslookup_ command allowed us to identify the IP address of Champlain's web server, practicing the _ping_ command allowed us to incorporate Champlain's IP address into the command to examine the server's statistics and approximate round trip times, and practicing the _tracert_ command also allowed us to incorporate Champlain's IP address into the command to, this time, trace the network traffic path that is apparent from the machine to the Champlain server. From that information, we determined what hop in the route corresponded to the location of the Champlain web server.
