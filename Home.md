@@ -1,6 +1,5 @@
 # Welcome to the Aidan-SYS-140 Wiki!
-## Main Account Page: https://github.com/AidanP017
-***
+
 ## Wiki Description
 This wiki covers Systems Fundamentals (SYS-140). This course introduces core operating system concepts and components, putting an emphasis on device management, file systems, input and output, memory, process threads, and storage. Central topics include:
 
@@ -11,8 +10,8 @@ This wiki covers Systems Fundamentals (SYS-140). This course introduces core ope
 * Virtualization
 * The history and future of systems software
 * The implementation and troubleshooting of system software
-***
-# Wiki Index
+
+## Wiki Index
 ### Week 1: Course Introduction
 Week 1 covered introductory material for the course, with a focus directed to number systems.
 
