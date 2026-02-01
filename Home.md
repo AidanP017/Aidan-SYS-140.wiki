@@ -12,19 +12,58 @@ This wiki covers Systems Fundamentals (SYS-140). This course introduces core ope
 * The implementation and troubleshooting of system software
 
 ## Wiki Index
-### Week 1: Course Introduction
-Week 1 covered introductory material for the course, with a focus directed to number systems.
+### Week 1: Number Systems
 
-[Week 01 Journal: Number Systems](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-01-Journal)
+[Week 01 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-01-Journal)
 
 ### Week 2: Data Types
-Week 2 covered material about data types, with a focus directed to different types of processing.
 
-[Week 02 Journal: Data Types](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-02-Journal)
+[Week 02 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-02-Journal)
 
-### Weeks 3 and 4: Memory
-Weeks 3 and 4 covered material about computer architecture, with a focus directed to memory.
+### Weeks 3: Memory
 
-[Week 03 Journal: Memory](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-03-Journal)
+[Week 03 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-03-Journal)
 
-### Week 
+### Week 4: Storage Methods
+
+[Week 04 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-04-Journal)
+
+### Week 5: Computer Design and Troubleshooting
+
+[Week 05 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-05-Journal)
+
+[Week 05 Lab](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-05-Lab:-Hard-Drives)
+
+### Week 6: System Utilities
+
+[Week 06 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-06-Journal)
+
+[Week 06 Lab](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-06-Lab:-PC-Purchase)
+
+### Week 7: 
+
+[
+
+### Week 8
+
+[
+
+### Week 9
+
+[
+
+### Week 10
+
+[
+
+### Week 11
+
+[
+
+### Week 12
+
+[
+
+### Week 13
+
+[
