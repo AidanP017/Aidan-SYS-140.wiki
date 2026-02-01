@@ -62,9 +62,6 @@ This wiki covers Systems Fundamentals (SYS-140). This course introduces core ope
 
 [Week 10 Lab b](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-10-Lab-b:-TCP-View-and-Whois)
 
-### Week 11: Scripting
-No entries were required for this week.
-
 ### Week 12: Security Policies
 
 [Week 12 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-12-Journal)
@@ -72,6 +69,3 @@ No entries were required for this week.
 ### Week 13: Information Security
 
 [Week 13 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-13-Journal)
-
-### Week 14: Securing Systems
-No entries were required for this week.
