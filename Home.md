@@ -40,30 +40,40 @@ This wiki covers Systems Fundamentals (SYS-140). This course introduces core ope
 
 [Week 06 Lab](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-06-Lab:-PC-Purchase)
 
-### Week 7: 
+### Week 7: Operating Systems
 
-[
+[Week 07 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-07-Journal)
 
-### Week 8
+[Week 07 Lab](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-07-Lab:-System-Administration-Tasks)
 
-[
+### Week 8: Input/Output (I/O) Interface
 
-### Week 9
+[Week 08 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-08-Journal)
 
-[
+### Week 9: Networking
 
-### Week 10
+[Week 09 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-09-Journal)
 
-[
+[Week 09 Lab](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-09-Lab:-Accessibility-Options)
 
-### Week 11
+### Week 10: Network and System Tools
 
-[
+[Week 10 Lab a](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-10-Lab-a:-Exploring-Network-Tools)
 
-### Week 12
+[Week 10 Lab b](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-10-Lab-b:-TCP-View-and-Whois)
 
-[
+### Week 11: Scripting
 
-### Week 13
+No entries were required for this week.
 
-[
+### Week 12: Security Policies
+
+[Week 12 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-12-Journal)
+
+### Week 13: Information Security
+
+[Week 13 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-13-Journal)
+
+### Week 14: Securing Systems
+
+No entries were required for this week.
