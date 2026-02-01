@@ -20,7 +20,7 @@ This wiki covers Systems Fundamentals (SYS-140). This course introduces core ope
 
 [Week 02 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-02-Journal)
 
-### Weeks 3: Memory
+### Week 3: Memory
 
 [Week 03 Journal](https://github.com/AidanP017/Aidan-SYS-140/wiki/Week-03-Journal)
 
